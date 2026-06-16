@@ -1,0 +1,9 @@
+No exponer datos personales: Evitar publicar información sensible como direcciones, números de identificación o teléfonos.
+
+Proteger credenciales: Usar contraseñas fuertes y únicas, además de habilitar autenticación de dos factores.
+
+Usar conexiones seguras: Implementar HTTPS y cifrado para proteger la comunicación entre usuarios y servidores.
+
+Registrar accesos: Mantener un historial de inicios de sesión y actividades para detectar anomalías o intentos de intrusión.
+
+Limitar acceso a información sensible: Definir roles y permisos para que solo usuarios autorizados puedan ver o modificar datos críticos.

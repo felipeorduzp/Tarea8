@@ -1,0 +1,5 @@
+1. Proteger contraseñas: Utilizar claves largas y complejas, combinando letras, números y símbolos.
+
+2. No compartir credenciales: Evitar enviar contraseñas o accesos por correo, chat o redes sociales.
+
+3. Mantener software actualizado: Instalar las últimas versiones y parches de seguridad para reducir vulnerabilidades.

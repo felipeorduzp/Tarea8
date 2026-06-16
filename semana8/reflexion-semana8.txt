@@ -1,0 +1,12 @@
+La seguridad digital es esencial para proteger plataformas tecnológicas comunitarias o participativas porque garantiza que el espacio sea confiable, transparente y libre de riesgos.
+
+
+Protección de datos sensibles: Las comunidades manejan información personal y registros de participación que, si se exponen, pueden generar suplantaciones o fraudes.
+
+Prevención de sabotajes o ataques: Sin medidas de seguridad, cualquier usuario malintencionado podría alterar bases de datos, manipular votaciones o difundir información falsa.
+
+Confianza en la participación: Cuando los miembros saben que sus datos están protegidos y que existen controles de acceso, participan con mayor seguridad y compromiso.
+
+Organización mediante roles y autenticación: No todos los usuarios deben tener los mismos permisos; moderadores y administradores requieren controles más estrictos para manejar información crítica.
+
+Equilibrio entre apertura y privacidad: La seguridad digital permite que la participación sea abierta en debates y propuestas, pero restringida en el manejo de datos privados o decisiones sensibles.

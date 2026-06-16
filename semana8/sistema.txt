@@ -1,0 +1,9 @@
+Comando: uname -a = Linux codespaces-9be26b 6.8.0-1052-azure #58~22.04.1-Ubuntu SMP Thu Mar 26 05:02:21 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+Muestra información detallada del sistema operativo y del kernel de Linux, incluyendo versión, arquitectura y fecha de compilación.
+Es útil porque permite conocer la plataforma exacta sobre la que corre el servidor, lo que ayuda en tareas de administración, compatibilidad y resolución de problemas.
+
+Comando: whoami  = codespace
+Muestra el nombre del usuario actual que está ejecutando la sesión.
+Es útil porque confirma con qué permisos y credenciales se están ejecutando los procesos, lo cual es clave para la seguridad y la gestión de accesos.
+
+Conocer datos del sistema operativo, kernel y usuario activo es fundamental para administrar un servidor de manera segura y eficiente. Permite verificar compatibilidad de software, aplicar actualizaciones adecuadas
